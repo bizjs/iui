@@ -32,12 +32,7 @@ export default defineConfig({
       },
     },
     rollupOptions: {
-      external: [
-        'react',
-        'react-dom',
-        'react/jsx-runtime',
-        '@radix-ui/react-slot',
-      ],
+      external: ['react', 'react-dom', 'react/jsx-runtime', '@radix-ui/react-slot'],
       output: {
         globals: {
           react: 'React',

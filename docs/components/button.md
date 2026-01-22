@@ -15,6 +15,7 @@ import { Button } from '@bizjs/iui'
 <Button buttonType="text">Text</Button>
 <Button buttonType="link">Link</Button>
 ```
+<demo react="./button-demos/demo1.tsx" />
 
 ## 危险按钮
 

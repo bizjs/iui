@@ -72,6 +72,9 @@ importers:
       vitepress:
         specifier: ^1.5.0
         version: 1.6.4(@algolia/client-search@5.47.0)(@types/node@25.0.10)(@types/react@18.3.27)(lightningcss@1.30.2)(postcss@8.5.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(search-insights@2.17.3)(typescript@5.9.3)
+      vitepress-demo-plugin:
+        specifier: ^1.5.1
+        version: 1.5.1(shiki@2.5.0)(vitepress@1.6.4(@algolia/client-search@5.47.0)(@types/node@25.0.10)(@types/react@18.3.27)(lightningcss@1.30.2)(postcss@8.5.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(search-insights@2.17.3)(typescript@5.9.3))(vue@3.5.27(typescript@5.9.3))
 
 packages:
 
@@ -3116,6 +3119,13 @@ packages:
         optional: true
       yaml:
         optional: true
+
+  vitepress-demo-plugin@1.5.1:
+    resolution: {integrity: sha512-WXfbRRdbZKvmDm71Y3PaCPr3uJymwVdtBMM3Jh3iOOJXJizYY2b6hDiZKEyjEett8J2RjM8euAIbbGPmfIxO2A==}
+    peerDependencies:
+      shiki: '*'
+      vitepress: '*'
+      vue: ^3.2.0
 
   vitepress@1.6.4:
     resolution: {integrity: sha512-+2ym1/+0VVrbhNyRoFFesVvBvHAVMZMK0rw60E3X/5349M1GuVdKeazuksqopEdvkKwKGs21Q729jX81/bkBJg==}
@@ -6239,6 +6249,12 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.6.1
       lightningcss: 1.30.2
+
+  vitepress-demo-plugin@1.5.1(shiki@2.5.0)(vitepress@1.6.4(@algolia/client-search@5.47.0)(@types/node@25.0.10)(@types/react@18.3.27)(lightningcss@1.30.2)(postcss@8.5.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(search-insights@2.17.3)(typescript@5.9.3))(vue@3.5.27(typescript@5.9.3)):
+    dependencies:
+      shiki: 2.5.0
+      vitepress: 1.6.4(@algolia/client-search@5.47.0)(@types/node@25.0.10)(@types/react@18.3.27)(lightningcss@1.30.2)(postcss@8.5.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(search-insights@2.17.3)(typescript@5.9.3)
+      vue: 3.5.27(typescript@5.9.3)
 
   vitepress@1.6.4(@algolia/client-search@5.47.0)(@types/node@25.0.10)(@types/react@18.3.27)(lightningcss@1.30.2)(postcss@8.5.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(search-insights@2.17.3)(typescript@5.9.3):
     dependencies:
